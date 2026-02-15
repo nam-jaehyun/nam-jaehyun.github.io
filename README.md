@@ -184,5 +184,5 @@ Department of Computer Engineering, **Dankook University**, Republic of Korea
 ---
 
 <div align="center">
-  <small>Last updated: December 2025</small>
+  <small>Last updated: Feb. 2026</small>
 </div>
