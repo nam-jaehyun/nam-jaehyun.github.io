@@ -9,12 +9,13 @@ Department of Computer Engineering, **Dankook University**, Republic of Korea
 
 ## 🚀 Introduction
 
-I am an Assistant Professor at the **Department of Computer Engineering, Dankook University**. My research interests focus on the design and implementation of networked systems that pursue **high performance and strong security**. I study performance and security issues in modern cloud computing environments and develop cloud-native solutions to address them.
+**Jaehyun Nam** is an assistant professor in Department of Computer Engineering, College of SW Convergence, Dankook University. He is also maintaining a CNCF sandbox project, KubeArmor. He received his Ph.D. in School of Computing (advisor, Professor Seungwon Shin) from KAIST. He previously received his B.S. in Computer Science and Engineering from Sogang University and his M.S. in Graduate School of Information Security (advisor, Professor KyoungSoo Park) from KAIST. Before joining Dankook University, he was a principal scientist at AccuKnox and designed various security solutions for today’s cloud and edge computing systems.
 
 **Research Keywords:**
-* Cloud Computing
-* System Virtualization & Containerization
-* System & Network Security
+* Cloud Observability and Security
+* Secure Cloud Infrastructure
+* AI Security Automation
+* Adaptive Policy Synthesis
 
 ---
 
