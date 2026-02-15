@@ -73,7 +73,7 @@ Department of Computer Engineering, **Dankook University**, Republic of Korea
 ### 2025
 * **[Sensors] Aquila: Efficient In-Kernel System Call Telemetry for Cloud-Native Environments**
     * Juyong Shin, Jisu Kim, and **Jaehyun Nam**
-* **[SIGCOMM Short] HardMesh: Enabling High-performance Service Mesh Ingress Processing with SmartNICS**
+* **[SIGCOMM Short] HardMesh: Enabling High-performance Service Mesh Ingress Processing with SmartNICs**
     * Myoungsung You, **Jaehyun Nam**, Minjae Seo, Taejune Park, and Seungwon Shin
 
 ### 2024
