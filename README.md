@@ -1,22 +1,15 @@
-<div align="center">
-
 # Jaehyun Nam, Ph.D.
 
 **Assistant Professor**  
 Department of Computer Engineering, **Dankook University**, Republic of Korea
 
-[namjh@dankook.ac.kr](mailto:namjh@dankook.ac.kr) • [https://boanlab.com](https://boanlab.com)  
-Office: +82-31-8005-3663
+[namjh@dankook.ac.kr](mailto:namjh@dankook.ac.kr) • [https://boanlab.com](https://boanlab.com)
 
 ---
-</div>
 
 ## 🚀 Introduction
 
 I am an Assistant Professor at the **Department of Computer Engineering, Dankook University**. My research interests focus on the design and implementation of networked systems that pursue **high performance and strong security**. I study performance and security issues in modern cloud computing environments and develop cloud-native solutions to address them.
-
-🔹 **Key Highlight**
-> I maintain **[KubeArmor](https://kubearmor.io)**, a **CNCF project** that provides cloud-native runtime security enforcement by constraining the behavior of cloud workloads.
 
 **Research Keywords:**
 * Cloud Computing
@@ -37,7 +30,7 @@ I am an Assistant Professor at the **Department of Computer Engineering, Dankook
 
 **AccuKnox** | *Jul 2020 – Aug 2022*
 * **Principal Scientist**
-    * Lead of a CNCF project, **KubeArmor**, for cloud-native runtime security enforcement.
+    * Lead of a CNCF project, **[KubeArmor](https://kubearmor.io)**, for cloud-native runtime security enforcement.
     * Researched system/network security for cloud/edge computing (Runtime security, anomaly detection using eBPF & ML/DL).
 
 **KAIST** | *Mar 2020 – Jun 2020*
@@ -49,7 +42,7 @@ I am an Assistant Professor at the **Department of Computer Engineering, Dankook
 * **International Fellow** (Sept 2018 – Nov 2018): Reinforcement learning system for cloud resource management.
 * **Research Observer** (Dec 2017 – Mar 2018): Secure container architecture & vulnerability analysis.
 * **International Fellow** (Jun 2016 – Aug 2016): International SDN testbed for security evaluation.
-* **Research Observer** (Dec 2015 – Feb 2016): Composable SDN operating system (Barista).
+* **Research Observer** (Dec 2015 – Feb 2016): Composable SDN Control Plane.
 
 **Republic of Korea Army** | *Apr 2007 – Mar 2008*
 * **Information Security Technician** (CERT)
@@ -70,14 +63,20 @@ I am an Assistant Professor at the **Department of Computer Engineering, Dankook
 
 ## 📝 Publications
 
+### 2026
+* **[INFOCOM] RDNet: An RDMA-aware Container Network Interface for Cloud Environments**
+    * Myoungsung You, Minjae Seo, Seungwon Shin, and **Jaehyun Nam**
+* **[NDSI] HybridMesh: A Hardware-software Hybrid Approach for Accelerating Service Mesh Ingress**
+    * Myoungsung You, **Jaehyun Nam**, Minjae Seo, Taejune Park, and Seungwon Shin
+
 ### 2025
-* **[MDPI Sensors] Aquila: Efficient In-Kernel System Call Telemetry for Cloud-Native Environments**
+* **[Sensors] Aquila: Efficient In-Kernel System Call Telemetry for Cloud-Native Environments**
     * Juyong Shin, Jisu Kim, and **Jaehyun Nam**
 * **[SIGCOMM Short] HardMesh: Enabling High-performance Service Mesh Ingress Processing with SmartNICS**
     * Myoungsung You, **Jaehyun Nam**, Minjae Seo, Taejune Park, and Seungwon Shin
 
 ### 2024
-* **[MDPI Sensors] On the Analysis of Inter-Relationship between Auto-Scaling Policy and QoS of FaaS Workloads**
+* **[Sensors] On the Analysis of Inter-Relationship between Auto-Scaling Policy and QoS of FaaS Workloads**
     * Sara Hong, Yeeun Kim, **Jaehyun Nam**, and Seongmin Kim
 * **[ICDCS] HardWhale: A Hardware-isolated Network Security Enforcement System for Cloud Environments**
     * Myoungsung You, **Jaehyun Nam**, Hyunmin Seo, Minjae Seo, and Seungwon Shin
@@ -115,7 +114,7 @@ I am an Assistant Professor at the **Department of Computer Engineering, Dankook
     * **Jaehyun Nam**, Seungsoo Lee, Hyunmin Seo, Phillip Porras, Vinod Yegneswaran, and Seungwon Shin
 
 ### 2019
-* **[ComNet] SODA: A Software-defined Security Framework for IoT Environments**
+* **[Computer Networks] SODA: A Software-defined Security Framework for IoT Environments**
     * Yeonkeun Kim*, **Jaehyun Nam***, Taejune Park, Sandra Scott-Hayward, and Seungwon Shin (* equal contribution)
 * **[ToN] Operator-defined Reconfigurable Network OS for Software-Defined Networks**
     * **Jaehyun Nam**, Hyeonseong Jo, Yeonkeun Kim, Phillip Porras, Vinod Yegneswaran, and Seungwon Shin
@@ -151,6 +150,9 @@ I am an Assistant Professor at the **Department of Computer Engineering, Dankook
 
 ## 🔬 Research Projects
 
+* **Development of High Available and High Performance 6G Cross Cloud Infrastructure Technology** (IITP, Jan 2025 - Present)
+* **Research on Cloud-Native Crypto Agility** (Samsung SDS, Jan 2024 - Dec 2024)
+* **Cloud Continuum for Enabling Large Scale AI Services** (IITP, July 2023 - Present)
 * **Cloud-native Workload Observability and Runtime Security Enforcement** (NRF, Mar 2023 – Present)
 * **Development of SDN Security Technologies** (IITP, Aug 2018 – Dec 2019)
 * **Network Security Enhancement using SDN/NFV** (Samsung Electronics, Apr 2017 – Dec 2017)
