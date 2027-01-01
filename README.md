@@ -11,7 +11,7 @@ Department of Computer Engineering, **Dankook University**, Republic of Korea
 
 **Jaehyun Nam** is an assistant professor in the Department of Computer Engineering at Dankook University, where he leads [Networked Systems and Security Lab (BoanLab)](https://boanlab.com). His research focuses on the observability, security, and performance of cloud-native systems, with recent work extending to AI workloads, GPU sharing, and 5G core networks. He also maintains [KubeArmor](https://kubearmor.io), a CNCF sandbox project for cloud-native runtime security enforcement.
 
-He received his Ph.D. from the School of Computing (advisor: Prof. Seungwon Shin) and his M.S. from the Graduate School of Information Security (advisor: Prof. KyoungSoo Park) at KAIST, and his B.S. in Computer Science and Engineering from Sogang University. Before joining Dankook University, he was a principal scientist at AccuKnox, where he designed security solutions for cloud and edge computing systems.
+He received his Ph.D. (advisor: Prof. Seungwon Shin) and M.S. (advisor: Prof. KyoungSoo Park) in Information Security from KAIST, and his B.S. in Computer Science and Engineering from Sogang University. Before joining Dankook University, he was a principal scientist at AccuKnox, where he designed security solutions for cloud and edge computing systems.
 
 **Research Interests**
 * **Cloud-native observability and security:** eBPF-based telemetry, runtime enforcement, adaptive policy synthesis
