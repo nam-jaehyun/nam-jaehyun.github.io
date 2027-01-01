@@ -54,13 +54,13 @@ He received his Ph.D. from the School of Computing (advisor: Prof. Seungwon Shin
 
 ## 🎓 Education
 
-* **Ph.D. in School of Computing** | KAIST (2015 – 2020)
+* **Ph.D. in Information Security**, KAIST (2015 – 2020)
     * *Thesis:* Architectural Approaches to Enhancing the Performance and Security of Cloud Networks
     * *Advisor:* Seungwon Shin
-* **M.S. in Information Security** | KAIST (2013 – 2015)
+* **M.S. in Information Security**, KAIST (2013 – 2015)
     * *Thesis:* Scaling the Performance of Intrusion Detection System on Many-Core Processors
     * *Advisor:* KyoungSoo Park
-* **B.S. in Computer Science & Engineering** | Sogang University (2010 – 2013)
+* **B.S. in Computer Science & Engineering**, Sogang University (2010 – 2013)
 
 ---
 
