@@ -67,6 +67,8 @@ He received his Ph.D. (advisor: Prof. Seungwon Shin) and M.S. (advisor: Prof. Ky
 ## 📝 Publications
 
 ### 2027
+* **[ACM ASIACCS]** [SYGMA: Analysis-Guided Preemptive Enforcement of Stateful Syscall Policies in Containers](https://cclab.info/papers/2027_her_asiaccs.pdf) — *to appear*
+    * Jin Her\*, Chihyeon Cho\*, **Jaehyun Nam**, and Seungsoo Lee (\* equal contribution)
 * **[IEEE INFOCOM]** CryptoFlex: Nondisruptive Rebinding of Cryptographic Implementations in Cloud Data Planes — *to appear*
     * Hyunjong Moon and **Jaehyun Nam**
 
